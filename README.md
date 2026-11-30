@@ -1,118 +1,169 @@
-# I'm Basher Mohammed (巴石)
+# Hi, I'm Basher Mohammed (巴石) 👋
 
-**Computer Science & Technology Student** at 西安石油大学 (Xi’an Shiyou University), China
-**Full Stack Desktop Application Developer||Backend Developer** | C# • .NET • SQL Server • ADO.NET • C++
+### Computer Science & Technology Student | C#/.NET Developer
 
----
+🎓 Studying Computer Science and Technology at **Xi'an Shiyou University (西安石油大学), China**.
 
-## 🚀 About Me
+💻 Focused on C#/.NET development, desktop applications, backend development, and database-driven systems.
 
-- 🎓 Studying **Computer Science and Technology** in Xi’an, China
-- 💻 Building desktop applications using **C# Windows Forms and .NET**
-- 🏗️ Experienced with **Object-Oriented Programming (OOP)** and layered application architecture
-- 🗄️ Working with **SQL Server and ADO.NET** to build database-driven applications
-- 🌱 Strong foundation in **C++ Data Structures & Algorithms**
-- 🎯 Goal: Become a professional **Full-Stack Developer**
+🚀 Interested in building maintainable software using Object-Oriented Programming, layered architecture, and software engineering principles.
 
 ---
 
-## 🛠️ Tech Stack
+## 👨‍💻 About Me
 
-### Languages
-
-- **C++**  
-  - Data Structures
-  - Algorithms
-  - Object-Oriented Programming
-
-- **C#**
-  - .NET Framework
-  - Windows Forms
-  - OOP
-  - ADO.NET
-  - Object-Oriented Programming
-
-- **SQL**
-  - SQL Server
-  - Database Design
-  - Queries
-  - Stored Procedures
+- 🎓 Computer Science & Technology student at Xi'an Shiyou University.
+- 💻 Developing desktop applications using C#, .NET Framework, and Windows Forms.
+- 🏗️ Practicing Object-Oriented Programming (OOP) and multi-layer architecture.
+- 🗄️ Working with SQL Server and ADO.NET for database-driven applications.
+- ⚙️ Exploring delegates, events, event-driven programming, and reusable components.
+- 🧠 Strong foundation in C++ Data Structures and Algorithms.
+- 🌱 Continuously improving my software architecture, backend development, and clean coding skills.
+- 🎯 Working toward becoming a professional software developer.
 
 ---
 
-## 🏗️ Backend & Database Skills
+## 🛠️ Technical Skills
 
-- ADO.NET for database communication
-- SQL Server database integration
-- CRUD operations
-- Multi-layer architecture:
-  - Presentation Layer
-  - Business Logic Layer
-  - Data Access Layer
-- Object-Oriented Design Principles
+### Programming Languages
+- **C#** – OOP, .NET Framework, Windows Forms, Delegates, Events
+- **C++** – OOP, Data Structures, Algorithms
+- **SQL** – SQL Server, Queries, Database Design, Stored Procedures
 
----
+### Frameworks & Technologies
+- .NET Framework
+- Windows Forms
+- ADO.NET
+- SQL Server
+- Visual Studio
+- Git & GitHub
+- Git Bash
 
-## 📂 Featured Projects
-
-### 🚗 DVLD - Driving License Management System
-
-A desktop application built using **C# Windows Forms** with a layered architecture.
-
-Features:
-- People Management
-- Data Access Layer
-- SQL Server integration
+### Software Development Concepts
 - Object-Oriented Programming
-- Database-driven application design
-
-**Technologies:**
-C# • .NET Framework • ADO.NET • SQL Server
-
-
-### ☕ C# Windows Forms Applications
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Small-Tech-Store](https://github.com/basheeralgunaid8-cmyk/Small-Tech-Store) | Laptop store simulation with shopping cart and order calculation | C# WinForms |
-| [Pizza-Project](https://github.com/basheeralgunaid8-cmyk/Pizza-Project) | Pizza customization application with automatic price calculation | C# WinForms |
+- Layered Architecture
+- Presentation Layer
+- Business Logic Layer
+- Data Access Layer
+- CRUD Operations
+- Delegates and Events
+- Event-Driven Programming
+- Software Design Principles
 
 ---
 
-## 🧠 C++ Data Structure Projects
+## 🚀 Featured Projects
+
+### 1. DVLD – Driving License Management System
+
+**My main desktop application project.**
+
+A database-driven driving license management system developed using C# Windows Forms and SQL Server.
+
+**Key areas:**
+- People Management
+- Driving License Management
+- Database Integration
+- Data Access Layer (DAL)
+- Business Logic Layer (BLL)
+- Object-Oriented Design
+- Multi-layer Application Architecture
+
+**Technologies:** C# • .NET Framework • Windows Forms • ADO.NET • SQL Server
+
+🔗 [View DVLD Repository](https://github.com/basheeralgunaid8-cmyk/DVLD-Driving-License-Management-System)
+
+### 2. C# Advanced Programming
+
+A practical learning repository focused on understanding advanced C# concepts through hands-on exercises.
+
+**Topics and practice areas:**
+- Windows Forms and User Controls
+- Delegates and Events
+- Publisher-Subscriber Pattern
+- EventArgs and Custom Events
+- Passing Data Between Forms
+- Lambda Expressions
+- Generics and Reflection
+- Serialization
+- Multithreading and Asynchronous Programming
+- Dependency Injection
+
+🔗 [CSharp-Advanced-Programming](https://github.com/basheeralgunaid8-cmyk/CSharp-Advanced-Programming)
+
+### 3. Small Tech Store
+
+A Windows Forms application simulating a laptop store with shopping cart functionality and order calculations.
+
+**Technologies:** C# • Windows Forms
+
+🔗 [View Repository](https://github.com/basheeralgunaid8-cmyk/Small-Tech-Store)
+
+### 4. Pizza Project
+
+A Windows Forms application for pizza customization and automatic price calculation.
+
+**Technologies:** C# • Windows Forms
+
+🔗 [View Repository](https://github.com/basheeralgunaid8-cmyk/Pizza-Project)
+
+---
+
+## ⚙️ Current C# Practice
+
+Currently developing practical examples to strengthen my understanding of delegates and event-driven programming.
+
+- Bank Account Notification System
+- New Order Event Example
+- Temperature Change Event Example
+- News Publisher-Subscriber Examples
+- Simple Events with Parameters
+- Passing Data Between Windows Forms
+
+Also exploring how delegates work internally, including delegate instances, Invoke(), invocation lists, and multicast delegates.
+
+---
+
+## 🧠 C++ Data Structures & Algorithms
+
+Practical implementations and algorithmic problem-solving exercises.
 
 | Project | Description |
-|---------|-------------|
-| Hash Table with Chaining | Hash table implementation with collision handling |
-| Minimum Spanning Tree | Kruskal's algorithm using Disjoint Set Union |
-| Circular Singly Linked List | Complete linked list implementation |
+|---|---|
+| Hash Table with Chaining | Hash tables and collision handling |
+| Minimum Spanning Tree | Kruskal's algorithm and Disjoint Set Union |
+| Circular Singly Linked List | Linked list implementation |
 | Student Management System | Console-based management system |
 | Algorithm Solutions | 50+ algorithm problems solved in C++ |
 
 ---
 
-## 🔨 What I'm Working On
+## 📚 Currently Learning
 
-- 🚀 Building the **DVLD Driving License Management System**
-- 🗄️ Improving database development using SQL Server
-- 🔌 Connecting applications using ADO.NET
-- 🏗️ Learning backend development concepts
-- 💡 Improving software architecture and clean code practices
+- Advanced C# Programming
+- Delegates, Events and Multicast Delegates
+- Multithreading and Asynchronous Programming
+- Software Architecture and Design Patterns
+- Backend Development
+- SQL Server and Database Development
+- Clean Code and Maintainable Software
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-![Basher's GitHub stats](https://github-readme-stats.vercel.app/api?username=basheeralgunaid8-cmyk&show_icons=true&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=basheeralgunaid8-cmyk&show_icons=true&theme=default)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=basheeralgunaid8-cmyk&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=basheeralgunaid8-cmyk&layout=compact&theme=default)
 
 ---
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/basheeralgunaid8-cmyk
+- **GitHub:** [basheeralgunaid8-cmyk](https://github.com/basheeralgunaid8-cmyk)
 
 ---
 
-⭐️ From **Basher Mohammed (巴石)** — Building software step by step 🚀
+⭐ Always learning, building, and improving — one project at a time.
+
+**Basher Mohammed (巴石)** 🚀
