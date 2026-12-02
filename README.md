@@ -1,54 +1,48 @@
-# I'm Basher Mohammed (巴石) 
+# Hi, I'm Basher Mohammed (巴石) 👋
 
 ### Computer Science & Technology Student | C#/.NET Developer
 
 🎓 Studying Computer Science and Technology at **Xi'an Shiyou University (西安石油大学), China**.
 
-💻 Focused on C#/.NET development, desktop applications, backend development, and database-driven systems.
+💻 Focused on software development, backend engineering, and building maintainable applications using C#, .NET, and SQL Server.
 
-🚀 Interested in building maintainable software using Object-Oriented Programming, layered architecture, and software engineering principles.
+🚀 Interested in software architecture, problem-solving, clean code, and designing reliable software systems.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science & Technology student at Xi'an Shiyou University.
-- 💻 Developing desktop applications using C#, .NET Framework, and Windows Forms.
-- 🏗️ Practicing Object-Oriented Programming (OOP) and multi-layer architecture.
-- 🗄️ Working with SQL Server and ADO.NET for database-driven applications.
-- ⚙️ Exploring delegates, events, event-driven programming, and reusable components.
-- 🧠 Strong foundation in C++ Data Structures and Algorithms.
-- 🌱 Continuously improving my software architecture, backend development, and clean coding skills.
-- 🎯 Working toward becoming a professional software developer.
+I am a Computer Science student passionate about software engineering and application development.
+
+My main focus is building structured, maintainable, and database-driven applications while strengthening my understanding of software design and engineering principles.
+
+- Applying **Object-Oriented Programming (OOP)** and software design principles.
+- Developing desktop applications using **C# and .NET**.
+- Implementing **layered architecture** and separation of concerns.
+- Building database-driven applications using **SQL Server and ADO.NET**.
+- Practicing **Data Structures and Algorithms** using C++.
+- Improving problem-solving, debugging, and software development skills.
+
+**Career Goal:** Become a professional Software Engineer and Full-Stack Developer.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
-- **C#** – OOP, .NET Framework, Windows Forms, Delegates, Events
-- **C++** – OOP, Data Structures, Algorithms
-- **SQL** – SQL Server, Queries, Database Design, Stored Procedures
+**Programming:** C# • C++ • SQL • Java
 
-### Frameworks & Technologies
-- .NET Framework
-- Windows Forms
-- ADO.NET
-- SQL Server
-- Visual Studio
-- Git & GitHub
-- Git Bash
+**Frameworks & Technologies:** .NET Framework • Windows Forms • ADO.NET • SQL Server
 
-### Software Development Concepts
-- Object-Oriented Programming
+**Software Engineering:**
+- Object-Oriented Programming (OOP)
 - Layered Architecture
-- Presentation Layer
-- Business Logic Layer
-- Data Access Layer
-- CRUD Operations
-- Delegates and Events
+- Separation of Concerns
+- SOLID Principles (learning and applying)
+- Clean Code and Maintainability
 - Event-Driven Programming
-- Software Design Principles
+- Data Structures and Algorithms
+
+**Development Tools:** Visual Studio • Git • GitHub • Git Bash
 
 ---
 
@@ -56,97 +50,59 @@
 
 ### 1. DVLD – Driving License Management System
 
-**My main desktop application project.**
+A database-driven desktop application developed using C# Windows Forms and SQL Server.
 
-A database-driven driving license management system developed using C# Windows Forms and SQL Server.
-
-**Key areas:**
-- People Management
-- Driving License Management
-- Database Integration
-- Data Access Layer (DAL)
-- Business Logic Layer (BLL)
-- Object-Oriented Design
-- Multi-layer Application Architecture
+**Engineering Focus:**
+- Multi-layer architecture (Presentation, Business Logic, and Data Access).
+- Separation of concerns.
+- Object-oriented design.
+- Database integration using ADO.NET.
+- People and driving license management.
 
 **Technologies:** C# • .NET Framework • Windows Forms • ADO.NET • SQL Server
 
-🔗 [View DVLD Repository](https://github.com/basheeralgunaid8-cmyk/DVLD-Driving-License-Management-System)
+🔗 [View Project](https://github.com/basheeralgunaid8-cmyk/DVLD-Driving-License-Management-System)
 
 ### 2. C# Advanced Programming
 
-A practical learning repository focused on understanding advanced C# concepts through hands-on exercises.
+A practical repository exploring advanced C# concepts through hands-on exercises.
 
-**Topics and practice areas:**
-- Windows Forms and User Controls
-- Delegates and Events
-- Publisher-Subscriber Pattern
-- EventArgs and Custom Events
-- Passing Data Between Forms
-- Lambda Expressions
-- Generics and Reflection
-- Serialization
-- Multithreading and Asynchronous Programming
-- Dependency Injection
+**Key Topics:**
+- Delegates and Multicast Delegates.
+- Events and Event-Driven Programming.
+- Publisher-Subscriber Pattern.
+- Generic Delegates (Func, Action, Predicate).
+- Windows Forms and Data Communication.
+- Reflection, Generics, and Asynchronous Programming.
 
-🔗 [CSharp-Advanced-Programming](https://github.com/basheeralgunaid8-cmyk/CSharp-Advanced-Programming)
+🔗 [View Repository](https://github.com/basheeralgunaid8-cmyk/CSharp-Advanced-Programming)
 
-### 3. Small Tech Store
+### 3. Other Development Projects
 
-A Windows Forms application simulating a laptop store with shopping cart functionality and order calculations.
-
-**Technologies:** C# • Windows Forms
-
-🔗 [View Repository](https://github.com/basheeralgunaid8-cmyk/Small-Tech-Store)
-
-### 4. Pizza Project
-
-A Windows Forms application for pizza customization and automatic price calculation.
-
-**Technologies:** C# • Windows Forms
-
-🔗 [View Repository](https://github.com/basheeralgunaid8-cmyk/Pizza-Project)
+- [Small Tech Store](https://github.com/basheeralgunaid8-cmyk/Small-Tech-Store) – Desktop store simulation with shopping cart and order calculations.
+- [Pizza Project](https://github.com/basheeralgunaid8-cmyk/Pizza-Project) – Pizza customization and automatic price calculation.
 
 ---
 
-## ⚙️ Current C# Practice
+## 🧠 Computer Science Foundations
 
-Currently developing practical examples to strengthen my understanding of delegates and event-driven programming.
-
-- Bank Account Notification System
-- New Order Event Example
-- Temperature Change Event Example
-- News Publisher-Subscriber Examples
-- Simple Events with Parameters
-- Passing Data Between Windows Forms
-
-Also exploring how delegates work internally, including delegate instances, Invoke(), invocation lists, and multicast delegates.
+- Data Structures and Algorithms using C++.
+- Object-Oriented Programming.
+- Operating Systems.
+- Computer Organization.
+- Computer Graphics.
+- Software Engineering.
 
 ---
 
-## 🧠 C++ Data Structures & Algorithms
+## 📚 Currently Improving
 
-Practical implementations and algorithmic problem-solving exercises.
-
-| Project | Description |
-|---|---|
-| Hash Table with Chaining | Hash tables and collision handling |
-| Minimum Spanning Tree | Kruskal's algorithm and Disjoint Set Union |
-| Circular Singly Linked List | Linked list implementation |
-| Student Management System | Console-based management system |
-| Algorithm Solutions | 50+ algorithm problems solved in C++ |
-
----
-
-## 📚 Currently Learning
-
-- Advanced C# Programming
-- Delegates, Events and Multicast Delegates
-- Multithreading and Asynchronous Programming
-- Software Architecture and Design Patterns
-- Backend Development
-- SQL Server and Database Development
-- Clean Code and Maintainable Software
+- Advanced C# and .NET development.
+- Software Architecture and Design Patterns.
+- Backend Development.
+- Database Design and SQL Server.
+- Asynchronous and Multithreaded Programming.
+- Clean Code and Software Quality.
 
 ---
 
@@ -160,10 +116,10 @@ Practical implementations and algorithmic problem-solving exercises.
 
 ## 📫 Connect With Me
 
-- **GitHub:** [basheeralgunaid8-cmyk](https://github.com/basheeralgunaid8-cmyk)
+- GitHub: [basheeralgunaid8-cmyk](https://github.com/basheeralgunaid8-cmyk)
 
 ---
 
-⭐ Always learning, building, and improving — one project at a time.
+⭐ Building software, solving problems, and continuously improving as a Software Engineer.
 
 **Basher Mohammed (巴石)** 🚀
