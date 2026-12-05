@@ -1,4 +1,4 @@
-# Hi, I'm Basher Mohammed (巴石) 👋
+#  I'm Basher Mohammed (巴石) 
 
 ### Computer Science & Technology Student | C#/.NET Developer
 
